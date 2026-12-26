@@ -1,5 +1,5 @@
 baseURL = 'https://angelicagardner.com/'
-languageCode = "en"
+locale = "en"
 title = 'Angelica Gardner'
 theme = 'blowfish'
 
