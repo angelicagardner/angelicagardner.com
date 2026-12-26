@@ -89,3 +89,10 @@ html.dark .contact-form button:hover {
     gap: 0.75rem;
     margin-bottom: 1.5rem;
 }
+
+/* Homepage: keep the fade on scroll, drop the expensive full-screen blur */
+#background-blur {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    will-change: opacity;
+}
