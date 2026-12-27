@@ -94,4 +94,5 @@ html.dark .contact-form button:hover {
 #background-blur {
     -webkit-backdrop-filter: none !important;
     backdrop-filter: none !important;
+    will-change: opacity;
 }
