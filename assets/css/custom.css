@@ -90,9 +90,14 @@ html.dark .contact-form button:hover {
     margin-bottom: 1.5rem;
 }
 
-/* Homepage: keep the fade on scroll, drop the expensive full-screen blur */
-#background-blur {
+/* Homepage: near-solid header instead of a live blur over the photo */
+body:has(#background-image) #menu-blur {
     -webkit-backdrop-filter: none !important;
     backdrop-filter: none !important;
+    background-color: rgba(var(--color-neutral), 0.92) !important;
     will-change: opacity;
+}
+
+html.dark body:has(#background-image) #menu-blur {
+    background-color: rgba(var(--color-neutral-800), 0.92) !important;
 }
